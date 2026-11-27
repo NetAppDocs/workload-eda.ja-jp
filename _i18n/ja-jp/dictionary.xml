@@ -687,7 +687,6 @@
   <block id="91b5f8f96066d41fb5057458a69d5f81" category="list-text"><block ref="91b5f8f96066d41fb5057458a69d5f81" category="inline-link-macro-rx"></block></block>
   <block id="7c7708c4a86b73bb59e5e08ced5293bf" category="doc">Workload Factory for EDAにおけるレイテンシーの問題を分析する</block>
   <block id="ed960c97b9cba50c54da4a4beb0cddea" category="paragraph">遅延イベントを表示および分析する前に、<block ref="1a49b94c8c033bb71bcc3614a6b897ae" category="inline-link-macro-rx"></block>を実行しておく必要があります。</block>
-  <block id="d5f97a1cb8e0382743f28559f0c6ace7" category="list-text">潜在的な根本原因の説明</block>
   <block id="0a3d11a9c21fb1f2a4dc021dc4a83aad" category="list-text">推奨される修復手順</block>
   <block id="f6da12ee5ed910433c51d88e2e61a406" category="paragraph">レイテンシの問題を分析する際には、次の推奨事項を考慮してください：</block>
   <block id="9a573596af789d1f770a6210c953bdc7" category="list-text"><block ref="9a573596af789d1f770a6210c953bdc7" category="inline-link-macro-rx"></block></block>
@@ -931,7 +930,6 @@
   <block id="939c818555e5fa65655d447cc97817ae" category="section-title">しきい値を超えるレイテンシを持つボリュームを表示する</block>
   <block id="3cd32cbc73706e6bc220ece19622d604" category="list-text">レイテンシー分析パネルでは、レイテンシーチャートや時間枠、種類などの制御機能を含め、侵害の状況を素早く確認できます。「完全な分析を表示」を選択すると、基本分析、AI分析（オプション）、および追加のグラフを含む詳細なレイテンシー分析ページが開きます。詳細については、<block ref="6ebd25eb4c135c18dd20612e63ec5166" category="inline-link-macro-rx"></block>を参照してください。</block>
   <block id="0665519f24690502dfcb8f5913d6b056" category="paragraph">*重大度*列でレイテンシイベントを選択すると、そのイベントのレイテンシ分析パネルが開きます。このパネルには、レイテンシイベントのさまざまな表示方法を示すタブが含まれています。</block>
-  <block id="0f76eb72044a145a7b1eb778e6653a96" category="list-text">*基本*：自動分析の結果を表示します。ファイルシステムにリンクされている場合、コンポーネントの内訳を表示し、どのコンポーネントが遅延の原因となっているかを示します。リンクが存在しない場合は、追加するように促されます。影響を受けたボリュームの CloudWatch メトリクスのインタラクティブなレイテンシーグラフが表示されます。イベントをトリガーしたアラームに応じて、読み取りまたは書き込みのメトリクスが表示されます。異なる期間を選択したり、フィルターを使用して「すべて」、「読み取り」、「書き込み」、またはメタデータの操作を表示したりできます。</block>
   <block id="56dacd4284bdced92c0b004472a11758" category="list-text">*AI分析*：より詳細な調査を行い、具体的な根本原因と潜在的な改善策を特定します。</block>
   <block id="633009349fd0d4ddd69254b14ddb614b" category="list-text">*詳細なレイテンシー分析*：影響を受けたボリュームの CloudWatch メトリクスのインタラクティブなグラフを表示します。これらのグラフは、時間の経過に伴うレイテンシ、IOPS、およびスループットを示しています。イベントをトリガーしたアラームに応じて、読み取りまたは書き込みのメトリクスが表示されます。異なる期間を選択したり、フィルターを使用して「すべて」、「読み取り」、「書き込み」、または「メタデータ」の操作を表示したりできます。</block>
   <block id="b40f6683a1eb1ae3afa3737db2b06397" category="list-text">「Basic」タブを確認してください。リンクが接続されている場合は、コンポーネントの内訳を開いて、遅延の原因を確認してください。リンクが接続されていない場合は、コンポーネントを分析できるように、リンクを張るためのプロンプトを選択してください。</block>
@@ -1163,4 +1161,24 @@
   <block id="38e979158d55ae25a36aba4d97b0a8b4" category="list-text">成長傾向に基づいて将来の容量ニーズを計画する</block>
   <block id="2814ccd9bf1ef1faffa5931e29ee7f74" category="list-text">自動化の失敗に関するトラブルシューティング</block>
   <block id="7dc50386b3284326e1114e4e7f4eb3fd" category="section-title">2026年11月1日</block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="doc">自動AI分析用のボリュームを追跡</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">レイテンシーの問題が検出された際に、自動AI分析の対象となるボリュームを指定できます。分析結果は72時間保存され、通知メールにも含まれるため、自分で分析を実行しなくても原因を確認できます。</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">AI分析における根本原因のより明確な説明</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">AI分析を活用することで、遅延発生の原因をより明確に把握できます。この分析では、FlexCache、容量プール、ファイルシステムに関連する問題のほか、スループットとIOPSの制限、SSDの高い使用率、書き込みの飽和、同じリソースを使用している他のボリュームに関連する問題がないかを確認します。</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">レイテンシ分析結果は72時間保持されます</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">レイテンシ分析の結果が、インターフェース上で24時間ではなく72時間表示されるようになりました。これにより、ボリュームの過去の分析結果を確認できます。</block>
+  <block id="764f20ec2dd6a78505eaec1ab08fa0fb" category="section-title">DPボリュームのレイテンシの内訳</block>
+  <block id="45d5d8eb50bda01c3e493da6cbdf9431" category="paragraph">基本的なレイテンシ分析におけるコンポーネントの内訳は、データ保護（DP）ボリュームでは利用できません。</block>
+  <block id="c30b2280622d8f52334fe836e0543dd5" category="list-text">*基本*：自動分析の結果を表示します。ファイルシステムにリンクされている場合、コンポーネントの内訳を表示し、どのコンポーネントが遅延の原因となっているかを示します。リンクが存在しない場合は、追加するように促されます。データ保護（DP）ボリュームについては、コンポーネントの内訳は利用できません。影響を受けたボリュームのCloudWatchメトリクスのインタラクティブなレイテンシグラフが表示されます。イベントをトリガーしたアラームに応じて、読み取りまたは書き込みのメトリクスが表示されます。異なる期間を選択したり、フィルターを使用して「すべて」、「読み取り」、「書き込み」、または「メタデータ」の操作を表示したりできます。</block>
+  <block id="c6c30df2997883eea8c8f301f7a599ac" category="list-text">FlexCache、容量プール、ファイルシステムの原因、スループットとIOPSの制限、高いSSD使用率、書き込み飽和、および同じリソースを使用する他のボリュームをチェックする、潜在的な根本原因の説明。</block>
+  <block id="f28679041ebdc639726306886c3536d4" category="section-title">自動分析用のボリュームを追跡</block>
+  <block id="5cc00eaaa4ee3f52f70cedfb04df2a66" category="paragraph">追跡対象のボリュームは、遅延イベントが検出されると自動的にAI分析を受けるため、分析を開始しなくても原因を確認できます。</block>
+  <block id="be8385142d03432caa2702e8fa2ff77d" category="list-text">ボリュームを追跡するには、1つまたは複数のボリュームを選択し、追跡対象としてマークします。追跡を停止するには、それらの選択を解除してください。</block>
+  <block id="2d589364448aa47e5d0c3915699388c3" category="list-text">追跡対象ボリュームには、AI分析インジケータの横に追跡インジケータが表示されます。テーブルをフィルタリングして、追跡対象ボリュームのみを表示できます。</block>
+  <block id="65263ccaebb6988b3467ecddae578d0d" category="list-text">分析結果は、手動分析も含め、72時間保持されます。自動分析結果にはタイムスタンプが表示され、右側のパネルの*AI分析*セクションと詳細分析ページに表示されます。</block>
+  <block id="6729823054470da17caf1edccc7bd348" category="list-text">自動分析は、新たな遅延イベントが発生した場合、または前回の分析から24時間経過した場合にのみ再度実行されます。</block>
+  <block id="0ce9ecf0ee56adb4193e9b9818ce529c" category="list-text">手動で分析を実行すると、現在の結果が上書きされます。</block>
+  <block id="9d421cf9cf97c7b1555ec3673f553a82" category="list-text">追跡対象ボリュームは30日後に自動的に選択解除されます。</block>
+  <block id="c555be87e5b227321ac7fe2dedfa27aa" category="list-text">通知メールには、自動分析の結果が含まれています。</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
 </blocks>
