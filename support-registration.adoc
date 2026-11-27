@@ -7,7 +7,7 @@ summary: NetAppテクニカル サポートでサポート ケースを開く前
 = Workload Factory for EDAのサポートに登録する
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ NSS アカウントをお持ちのNetApp のお客様の場合は、 NetApp Cons
 *リソース* ページには、アカウントがサポートに登録されていることが表示されます。
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["アカウントのシリアル番号、緑色のチェックボックス、および「サポートに登録済み」というテキストが表示されているスクリーンショット。"]
+image:screenshot-support-registration.png["アカウントのシリアル番号、緑色のチェックボックス、および「サポートに登録済み」というテキストが表示されているスクリーンショット。"]
 
 +
 NetApp ConsoleログインにNetApp Support Siteアカウントを関連づけていない場合、他のNetApp Consoleユーザーには同じサポート登録ステータスが表示されません。ただし、これはNetAppアカウントがサポートに登録されていないことを意味するものではありません。アカウント内の 1 人のユーザーがこれらの手順を実行していれば、アカウントは登録済みになります。
@@ -93,7 +93,7 @@ NetAppを初めて使用し、NSS アカウントをお持ちでない場合は�
 
 . サポート リソース ページからアカウント ID シリアル番号を見つけます。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["「サポート」が最初のオプションとしてリストされている「ヘルプ」メニューのスクリーンショット"]
+image:screenshot-serial-number.png["「サポート」が最初のオプションとしてリストされている「ヘルプ」メニューのスクリーンショット"]
 
 . 移動先 https://register.netapp.com["NetAppのサポート登録サイト"^]*私は登録済みのNetApp顧客ではありません* を選択します。
 . 必須フィールド（赤いアスタリスクが付いているフィールド）に入力します。

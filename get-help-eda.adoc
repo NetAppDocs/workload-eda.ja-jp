@@ -7,7 +7,7 @@ summary: 'NetApp は、Workload Factory とそのクラウド サービスをさ
 = EDA向けWorkload Factoryのサポートを受ける
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Workload Factory コミュニティに参加して、進行中のディスカッ
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["NetAppサポートでケースを作成できる「ケースの作成」フォームのスクリーンショット。"]
+image:screenshot-create-case.png["NetAppサポートでケースを作成できる「ケースの作成」フォームのスクリーンショット。"]
 
 
 
@@ -141,19 +141,19 @@ image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/sc
 ** *組織のケース*の下で*表示*を選択すると、会社に関連付けられているすべてのケースが表示されます。
 ** 正確な日付範囲を選択するか、別の期間を選択して日付範囲を変更します。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["ケース管理ページの表の上にあるオプションのスクリーンショット。正確な日付範囲、または過去 7 日間、30 日間、または 3 か月間を選択できます。"]
+image:screenshot-case-management-date-range.png["ケース管理ページの表の上にあるオプションのスクリーンショット。正確な日付範囲、または過去 7 日間、30 日間、または 3 か月間を選択できます。"]
 
 ** 列の内容をフィルタリングします。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["「アクティブ」や「クローズ」などの特定のステータスに一致するケースを除外できる、「ステータス」列のフィルター オプションのスクリーンショット。"]
+image:screenshot-case-management-filter.png["「アクティブ」や「クローズ」などの特定のステータスに一致するケースを除外できる、「ステータス」列のフィルター オプションのスクリーンショット。"]
 
-** 表に表示される列を変更するには、image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["表に表示されるプラスアイコン"]次に、表示する列を選択します。
+** テーブルに表示される列を変更するには、image:icon-table-columns.png["表に表示されるプラスアイコン"]を選択してから、表示する列を選択します。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["テーブルに表示できる列を示すスクリーンショット。"]
+image:screenshot-case-management-columns.png["テーブルに表示できる列を示すスクリーンショット。"]
 
 
 
-. 既存のケースを管理するには、image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["表の最後の列に表示される3つの点のアイコン"]利用可能なオプションのいずれかを選択します。
+. image:icon-table-action.png["表の最後の列に表示される3つの点のアイコン"]を選択し、利用可能なオプションのいずれかを選択して、既存のケースを管理します：
 +
 ** *ケースを表示*: 特定のケースに関する詳細をすべて表示します。
 ** *ケースノートを更新*: 問題に関する追加の詳細を入力するか、*ファイルのアップロード*を選択して最大 5 つのファイルを添付します。
@@ -164,6 +164,6 @@ image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/sc
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["表の最後の列にあるメニューを選択した後に実行できるアクションを示すスクリーンショット。"]
+image:screenshot-case-management-actions.png["表の最後の列にあるメニューを選択した後に実行できるアクションを示すスクリーンショット。"]
 
 
